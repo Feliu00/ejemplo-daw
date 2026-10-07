@@ -1,8 +1,8 @@
-package Refuerzo1;
+package Presencial.Refuerzo1;
 
 import java.util.Scanner;
 
-public class Ejercicio1 {
+public class Ejercicio2 {
     public static void main(String[] args) {
 
         int numero;
@@ -10,7 +10,10 @@ public class Ejercicio1 {
         System.out.println("Introduce el numero entero:");
         numero = sc.nextInt();
 
-        System.out.println("El doble de este número es:" + numero * 2);
-        System.out.println("El triple de este número es:" + numero * 3);
+        if (numero % 2 == 0){
+            System.out.println("Tu número es par");
+        }else{
+            System.out.println("Tu numero es impar");
+        }
     }
 }

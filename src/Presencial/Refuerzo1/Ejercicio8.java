@@ -1,4 +1,4 @@
-package Refuerzo1;
+package Presencial.Refuerzo1;
 
 import java.util.Scanner;
 

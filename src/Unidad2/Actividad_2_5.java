@@ -1,4 +1,4 @@
-package Semipresencial;
+package Unidad2;
 
 import java.util.Scanner;
 
