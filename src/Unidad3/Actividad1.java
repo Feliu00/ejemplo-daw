@@ -8,16 +8,16 @@ public class Actividad1 {
         Scanner sc = new Scanner(System.in);
         System.out.print("Ingrese las edades (-1 para finalizar): ");
         edad = sc.nextInt();
-        if (edad == -1){
+        if (edad == -1) {
             System.out.println("No se ha introducido ninguna edad");
-        }else{
+        } else {
             int max = edad, min = edad;
-            while(edad != -1){
+            while (edad != -1) {
 
-                if(edad > max){
+                if (edad > max) {
                     max = edad;
                 }
-                if(edad < min){
+                if (edad < min) {
                     min = edad;
                 }
                 System.out.println("Ingrese la edad (-1 para finalizar): ");
